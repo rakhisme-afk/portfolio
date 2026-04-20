@@ -73,5 +73,5 @@
 
 ## 📩 Contact
 
-📧 accounts@zeeforce.in  
-🌐 Portfolio: (Add your portfolio link here)  
+📧 rakhis.me@gmail.com  
+🌐 Portfolio: https://github.com/rakhisme-afk/portfolio  
